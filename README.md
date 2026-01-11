@@ -1,0 +1,2 @@
+# Flask_Mysql5.7_demo
+一个使用Flask框架与mysql5.7数据库实现的登录注册小demo，方便高中生作为Flask初学者理解
